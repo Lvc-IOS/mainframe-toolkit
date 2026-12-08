@@ -25,3 +25,4 @@ Short notes and tips I collect while working on this.
 - **2026-12-03** — DFSORT: `SUM FIELDS=NONE,XSUM` keeps first record per key and dumps the rest
 - **2026-12-05** — DFSORT: `SUM FIELDS=NONE,XSUM` keeps first record per key and dumps the rest
 - **2026-12-06** — IDCAMS: `LISTCAT ENT(...) ALL` shows CI/CA splits — check before reorganising a KSDS
+- **2026-12-08** — DFSORT: `SUM FIELDS=NONE,XSUM` keeps first record per key and dumps the rest
