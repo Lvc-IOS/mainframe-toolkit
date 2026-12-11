@@ -28,3 +28,4 @@ Short notes and tips I collect while working on this.
 - **2026-12-08** — DFSORT: `SUM FIELDS=NONE,XSUM` keeps first record per key and dumps the rest
 - **2026-12-10** — IDCAMS: `LISTCAT ENT(...) ALL` shows CI/CA splits — check before reorganising a KSDS
 - **2026-12-10** — SDSF: `PREFIX` + `OWNER` filters to find your jobs fast
+- **2026-12-11** — COBOL: `INITIALIZE` a group item instead of MOVE SPACES/ZEROS field by field
