@@ -31,3 +31,4 @@ Short notes and tips I collect while working on this.
 - **2026-12-11** — COBOL: `INITIALIZE` a group item instead of MOVE SPACES/ZEROS field by field
 - **2026-12-12** — IDCAMS: `LISTCAT ENT(...) ALL` shows CI/CA splits — check before reorganising a KSDS
 - **2026-12-14** — DFSORT: `SUM FIELDS=NONE,XSUM` keeps first record per key and dumps the rest
+- **2026-12-17** — JCL: use `SET` symbols at the top so a job can be reused for test and prod
