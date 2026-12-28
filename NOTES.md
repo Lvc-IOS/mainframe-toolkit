@@ -35,3 +35,4 @@ Short notes and tips I collect while working on this.
 - **2026-12-17** — JCL: `COND=(4,LT)` skips the step if any previous RC > 4
 - **2026-12-20** — ISPF: `SRCHFOR` across a PDS beats browsing members one by one
 - **2026-12-23** — JCL: `COND=(4,LT)` skips the step if any previous RC > 4
+- **2026-12-28** — SDSF: `PREFIX` + `OWNER` filters to find your jobs fast
